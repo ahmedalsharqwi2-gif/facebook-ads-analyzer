@@ -1,0 +1,13 @@
+{
+  "name": "facebook-ads-analyzer",
+  "version": "1.0.0",
+  "description": "Arabic report from a Meta Ads Manager CSV: spend, results, cost per result, waste ranking, best campaign, and three actions with numbers. Handles Arabic and English exports, local only.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/facebook-ads-analyzer",
+  "license": "MIT",
+  "keywords": ["facebook-ads", "meta-ads", "csv", "arabic", "marketing-report"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
